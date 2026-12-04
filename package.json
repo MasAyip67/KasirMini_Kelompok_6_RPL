@@ -1,0 +1,9 @@
+{
+  "name": "kasirmini-uas",
+  "version": "1.1.0",
+  "description": "Aplikasi Kasir Sederhana dengan Implementasi DevOps, Manajemen Risiko, CI/CD GitHub Actions, dan Analisis Bug",
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  }
+}
